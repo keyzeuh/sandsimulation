@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://c1wp7cgf85ura"]
+
+[ext_resource type="Script" uid="uid://bgn5mkq1y2nam" path="res://scripts/update_display.gd" id="1_dgi05"]
+
+[node name="UpdateDisplay" type="Control" unique_id=1308421874]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dgi05")
+
+[node name="fps_text" type="Label" parent="." unique_id=1239878525]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "FPS : X "
+
+[node name="Label" type="Label" parent="." unique_id=961585478]
+layout_mode = 0
+offset_top = 23.0
+offset_right = 54.0
+offset_bottom = 46.0
+text = "sand simulation"
